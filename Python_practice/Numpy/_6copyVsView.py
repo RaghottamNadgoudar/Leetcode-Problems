@@ -18,3 +18,4 @@ sub_np_data2 = np_data[1:4].copy()  # Explicit copy → independent of original 
 # sub_np_data2[2] = 200              # Modifying this will NOT affect 'np_data'
 
 print(np_data, sub_np_data2)        # np_data = original array (view affected earlier), sub_np_data2 = independent copy
+
