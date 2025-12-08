@@ -1,22 +1,29 @@
 class Solution
 {
 public:
-    vector<string> fizzBuzz(int n)
+    int trap(vector<int> &height)
     {
-        vector<string> ans;
-        ans.reserve(n);
-
-        for (int i = 1; i <= n; i++)
+        int res = 0;
+        int l = 0;
+        int n = height.size();
+        int r = n - 1;
+        int lmax = 0;
+        int rmax = 0;
+        while (l <= r)
         {
-            if (i % 15 == 0)
-                ans.push_back("FizzBuzz");
-            else if (i % 3 == 0)
-                ans.push_back("Fizz");
-            else if (i % 5 == 0)
-                ans.push_back("Buzz");
+            rmax = max(rmax, height[r]);
+            lmax = max(lmax, height[l]);
+            if (lmax < rmax)
+            {
+                res += lmax - height[l];
+                l++;
+            }
             else
-                ans.push_back(to_string(i));
+            {
+                res += rmax - height[r];
+                r--;
+            }
         }
-        return ans;
+        return res;
     }
 };
