@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "hash-table",
+    "name": "Hash Table",
+    "tagId": "6"
+  },
+  "updatedAt": "2026-11-30T15:50:40.269Z",
+  "problems": [
+    {
+      "frontendId": "1357",
+      "title": "Apply Discount Every n Orders",
+      "slug": "apply-discount-every-n-orders",
+      "problemName": "1357-apply-discount-every-n-orders",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+      "folderPath": "1357-apply-discount-every-n-orders/",
+      "readmePath": "1357-apply-discount-every-n-orders/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1357-apply-discount-every-n-orders.cpp",
+          "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.cpp",
+          "sha": "cf484d822747848f3b6174ca39d577f2f7a5f861",
+          "lastSyncedAt": "2026-11-30T15:50:40.269Z"
+        }
+      ]
+    }
+  ]
+}
